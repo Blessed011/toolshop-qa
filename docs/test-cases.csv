@@ -184,3 +184,22 @@ TC-ACC-01,Изменение имени в профиле,P3,Пользоват�
 телефон: 0612345678; 
 e-mail: qa.student05@example.com; 
 пароль - по подсказкам формы.",Имя корректно изменилось в навбаре и на странице My profile.,Имя корректно изменилось в навбаре и на странице My profile.,Passed,
+TC-CNT-01,Корректно заполненная форма обратной связи,P2,Пользователь авторизован,"1) Перейти на вкладку Contact.
+2) Выбрать любой Subject.
+3) Написать любой набор из 50+ символов в поле Message.
+4) Нажать кнопку Send.","Message: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",Сообщение отправилось; запись о нем добавилась в My messages.,Сообщение отправилось; запись о нем добавилась в My messages.,Passed,
+TC-CNT-02,Форма обратной связи с прикрепленным пустым файлом txt,P2,Пользователь авторизован,"1) Перейти на вкладку Contact.
+2) Выбрать любой Subject.
+3) Написать любой набор из 50+ символов в поле Message.
+4) Прикрепить в Attachment пустой txt-файл.
+5) Нажать кнопку Send.","Message: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",Сообщение отправилось; запись о нем добавилась в My messages.,Сообщение отправилось; запись о нем добавилась в My messages.,Passed,
+TC-CNT-03,Форма обратной связи с прикрепленным файлом txt больше 0kb,P2,Пользователь авторизован,"1) Перейти на вкладку Contact.
+2) Выбрать любой Subject.
+3) Написать любой набор из 50+ символов в поле Message.
+4) Прикрепить в Attachment txt-файл больше 0kb.
+5) Нажать кнопку Send.","Message: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",Сообщение не отправилось; запись о нем не добавилась в My messages; появилась ошибка размера txt-файла.,Сообщение не отправилось; запись о нем не добавилась в My messages; появилась ошибка размера txt-файла.,Passed,
+TC-CNT-04,Форма обратной связи с прикрепленным файлом не txt расширения,P2,Пользователь авторизован,"1) Перейти на вкладку Contact.
+2) Выбрать любой Subject.
+3) Написать любой набор из 50+ символов в поле Message.
+4) Прикрепить в Attachment jpg-файл.
+5) Нажать кнопку Send.","Message: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",Сообщение не отправилось; запись о нем не добавилась в My messages; появилась ошибка расширения файла.,Сообщение не отправилось; запись о нем не добавилась в My messages; появилась ошибка расширения файла.,Passed,
