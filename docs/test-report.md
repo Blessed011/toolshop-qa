@@ -26,6 +26,7 @@
 | Major | 1 |
 | Minor | 1 |
 | Trivial | 0 |
+
 Список и ссылки: docs/bug-reports.md
 
 ## 4. Что не проверено
