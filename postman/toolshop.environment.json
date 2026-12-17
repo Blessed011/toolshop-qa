@@ -1,0 +1,28 @@
+{
+	"id": "2f7142a3-54a9-44ef-aef4-81cdc489013b",
+	"name": "Toolshop",
+	"values": [
+		{
+			"key": "baseUrl",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "productId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-17T10:52:34.568Z",
+	"_postman_exported_using": "Postman/12.41.3-261217-0231"
+}
